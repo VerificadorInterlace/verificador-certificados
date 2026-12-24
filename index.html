@@ -32,12 +32,12 @@
 
 <div class="card" id="form-card">
   <div class="logo">
-    <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/cf/Bandera_Peru.svg/100px-Bandera_Peru.svg.png" alt="Logo">
+  <img src="LogoInt.png" alt="Logo" style="height: 60px;">
   </div>
   <h1>Sistema de Verificación de Certificados</h1>
   <label>Ingrese el código del certificado</label>
-  <small>Ejemplo: cert_xxfd4xqs</small>
-  <input type="text" id="codigo" placeholder="cert_xxfd4xqs"
+  <small>Incluir guiones y caracteres tal como aparece en tu certificado</small>
+  <input type="text" id="codigo" placeholder="Ingrese su código aquí"
     onkeydown="if(event.key==='Enter') verificar()">
   <button class="btn" onclick="verificar()">Verificar</button>
 </div>
